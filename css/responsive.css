@@ -1,0 +1,408 @@
+/* 
+   GLOBAL RESET + PREVENT OVERFLOW
+*/
+@media (max-width: 1200px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    * {
+        box-sizing: border-box;
+    }
+}
+
+/* 
+   NAVBAR
+*/
+@media (max-width: 992px) {
+
+    .navbar {
+        height: 80px;
+        padding: 0 20px;
+        justify-content: space-between;
+    }
+
+    .navbar img {
+        width: 130px;
+    }
+
+    .navbar ul {
+        display: none; 
+    }
+}
+
+/* 
+   HERO / HOME SECTION
+ */
+@media (max-width: 992px) {
+    
+    .content {
+        flex-direction: column;
+        text-align: center;
+        padding: 120px 20px 40px;
+        height: auto;
+    }
+
+    .content .col {
+        width: 100%;
+        padding: 0 10px;
+    }
+
+    .content img {
+        width: 100%;
+        height: auto;
+    }
+
+    .links {
+        justify-content: center;
+        margin-left: 0;
+        gap: 20px;
+    }
+
+    .links button {
+        width: 160px;
+        height: 45px;
+        font-size: 16px;
+    }
+}
+
+/* 
+   ABOUT SECTION
+ */
+@media (max-width: 992px) {
+
+    .rows {
+        flex-direction: column;
+        gap: 30px;
+        padding: 0 20px;
+        margin-left: 0;
+    }
+
+    .rows img {
+        width: 100%;
+        height: auto;
+    }
+
+    .rows .col {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* 
+   SERVICES SECTION
+ */
+@media (max-width: 992px) {
+
+    .flex {
+        flex-direction: column;
+        gap: 30px;
+        padding: 0 20px;
+    }
+
+    .flex .card {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* 
+   PRICING BOXES
+ */
+@media (max-width: 992px) {
+
+    .boxs {
+        flex-direction: column;
+        gap: 30px;
+        align-items: center;
+        margin: 0;
+    }
+
+    .first-box,
+    .second-box,
+    .third-box {
+        width: 90%;
+        height: auto;
+        padding: 20px;
+    }
+}
+
+/*
+   DOCTORS SECTION
+ */
+@media (max-width: 992px) {
+
+    .photos {
+        flex-direction: column;
+        gap: 40px;
+        margin: 0;
+        align-items: center;
+    }
+
+    .photos img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* 
+   BLOGS SECTION
+ */
+@media (max-width: 992px) {
+
+    .imgs {
+        flex-direction: column;
+        gap: 40px;
+        margin: 0;
+        padding: 0 20px;
+        align-items: center;
+    }
+
+    .imgs img {
+        width: 100%;
+        height: auto;
+    }
+
+    .imgs .col {
+        width: 100%;
+    }
+}
+
+/* 
+   CONTACT SECTION=*/
+
+@media (max-width: 992px) {
+
+    #Contact .contentt {
+        flex-direction: column;
+        gap: 35px;
+        padding: 0 20px;
+    }
+
+    .form-control {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    #Contact input,
+    #Contact textarea {
+        width: 100%;
+    }
+}
+
+@media (max-width: 992px) {
+
+    .partt2 {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 20px;
+        text-align: center;
+    }
+
+    #footer form {
+        flex-direction: column;
+        gap: 15px;
+        padding: 0 15px;
+    }
+
+    #footer input {
+        width: 100%;
+    }
+
+    #footer button {
+        width: 100%;
+        height: 45px;
+    }
+}
+
+
+@media (max-width: 500px) {
+    
+    h1, h2, h3 {
+        font-size: 90%;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    button {
+        width: 100%;
+        height: 45px;
+    }
+}
+
+
+
+
+
+
+.menu-toggle {
+    display: none;
+    font-size: 32px;
+    cursor: pointer;
+    margin-right: 20px;
+}
+
+
+    
+
+
+@media (max-width: 1200px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar ul {
+        display: none; 
+        flex-direction: column;
+        width: 100%;
+        background: #fff;
+        padding: 20px 0;
+    }
+
+    .navbar ul.active {
+        display: flex;
+    }
+
+    .navbar ul li {
+        margin: 10px 0;
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .tittle {
+        width: 100%;        
+        padding: 0 20px;   
+        margin-top: 60px;
+    }
+
+    .tittle h2 {
+        font-size: 30px;
+    }
+
+    .tittle img {
+        width: 70px;
+    }
+
+    .container .tittle p {
+        max-width: 100%;
+        font-size: 16px;
+        margin: 0 auto;
+        text-align: center;
+    }
+}
+
+
+
+@media (max-width: 480px) {
+
+    .tittle h2 {
+        font-size: 24px;
+    }
+
+    .tittle img {
+        width: 55px;
+    }
+
+    .container .tittle p {
+        font-size: 15px;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+
+ .elements i{
+    font-size: 0px;
+ }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .navbar img {
+        width: 180px;   
+        margin: 10px auto 0 auto;
+    }
+
+    .navbar ul {
+        display: none; 
+        flex-direction: column;
+        width: 100%;
+        margin: 0;
+        padding: 10px 0;
+        background-color: #fff;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        position: absolute;
+        top: 100px; 
+        left: 0;
+    }
+
+    .navbar ul li {
+        text-align: center;
+        margin: 10px 0;
+    }
+
+    .navbar ul.active {
+        display: flex; 
+    }
+
+    .menu-toggle {
+        display: block;
+        font-size: 32px;
+        cursor: pointer;
+        margin: 10px auto;
+    }
+
+    ul a {
+        font-size: 20px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .navbar img {
+        width: 150px;
+    }
+
+    .menu-toggle {
+        font-size: 28px;
+    }
+
+    ul a {
+        font-size: 18px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

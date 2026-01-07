@@ -1,0 +1,695 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Hand:wght@400..700&family=Kalnia+Glaze:wght@100..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+*{
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+}
+ul{
+    list-style: none;
+}
+
+.navbar{
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 100px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+}
+.navbar img{
+    width: 250px;
+    margin-left: 100px;
+    margin-top: 20px;
+}
+.navbar ul{
+    display: flex;
+    width: 50%;
+    justify-content: space-between;
+    margin-right: 90px;
+    margin-top: 30px;
+    /* list-style: none; */
+}
+ul a{
+    color: #2c2d3f;
+    font-size: 24px;
+    font-weight: bold;
+    transition: 0.2s;
+} 
+ul a:hover{
+    color: #1a7bd1;
+}
+.content{
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    background-image: url( ./MedStar\ Hospital\ Images/bg-home.jpg);
+
+
+}
+.content .col{
+    font-family: "Poppins", sans-serif;
+    width: 1200px;
+    margin: auto;
+    padding: 0 2px;
+    word-spacing: 2px;
+
+}
+.col span{
+    color: #1a7bd1;
+}
+.col small{
+    font-weight: 800;
+    font-size: 14px;
+}
+
+
+.links {
+    display: flex;
+    gap: 18px; 
+    margin-left: 100px;
+    margin-top: 40px;
+}
+
+.button1, .button2 {
+    display: inline-block;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 5px;
+    color: #fff; 
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ;
+}
+
+.button1 {
+    background-color: #007bff; 
+}
+
+.button1:hover {
+    background-color: #0056b3;
+}
+
+.button2 {
+    background-color: #2c2d3f;
+
+}
+
+.button2:hover {
+    background-color: #218838; 
+}
+.col h2{
+    font-size: 37px;
+
+}
+/* .container{
+    max-width: 1200px;
+    margin: auto;
+} */
+ .tittle{
+
+     width:800px;
+     margin: auto;
+     margin-top: 90px;
+}
+ .tittle h2{
+    text-align: center;
+    width: 100%;
+    /* max-width: 380px; */
+    word-spacing: 2px;
+    font-size: 37px;
+
+
+}
+.tittle img{
+display: block;
+margin: auto;
+text-align: center;
+}
+.container .tittle p{
+    text-align: center;
+    margin: auto;
+    width: 100%;
+}
+.row hr{
+    width: 9%;
+    margin-left: 9px;
+    height: 2px;
+    background-color: #0665b3; 
+    border: none; 
+}
+    .rows{
+        display: flex;
+        max-width: 1200px;
+        margin: auto;
+        margin-left: 170px;
+        margin-top: 100px;
+        gap: 200px;
+}
+
+.container .rows img{
+    width: 430px;
+    height: 250px;
+    margin-right:60px;
+    border-radius: 4%;
+    margin-top: 90px;
+} 
+.row p{
+    max-width: 480px;
+} 
+.row .list{
+    display: flex;
+    gap: 20px;
+    margin-top: 40px;
+}
+.list i{
+    color: #0056b3;
+    font-size: 17px;
+}
+.footer{
+    display: flex;
+    /* background-color: #0056b3; */
+
+     background-image:linear-gradient(hwb(216 23% 11% / 0.411), rgb(57, 75, 236)),
+     url(./MedStar\ Hospital\ Images/info-bg.jpg)
+     ;
+   
+
+    width: 100%;
+    height: 180px;
+    justify-content: center;
+    align-items: center;
+    margin-top:190px ;
+}
+.footer i{
+    margin-top: 30px;
+    background-size: 1000px;
+    border-radius: 50%;
+    background-color: #fff;
+}
+.footer i {
+    display: inline-flex; 
+    justify-content: center; 
+    align-items: center; 
+    width: 50px; 
+    height: 50px; 
+    border-radius: 50%; 
+    background-color: #fff; 
+    margin-top: 30px; 
+    font-size: 24px; 
+    color: #0056b3;
+    text-align: center; 
+}
+    .footer i:hover{
+     border: 1.5px solid white;
+     color: rgb(250, 245, 245);
+     background-color: #0056b3;
+
+}
+
+.footer h3,p{
+    margin: 22px;
+    margin-left: 0;
+    /* color: rgb(240, 216, 216); */
+}
+.footer .icon1{
+    justify-content: space-between;
+
+}
+.flex{
+    position: relative;
+    display: flex;
+    margin-top: 80px;
+    text-align: center;
+}
+.flex i {
+    display: inline-flex; 
+    justify-content: center; 
+    align-items: center; 
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #fff; 
+    margin-top: 30px;
+    font-size: 30px;
+    color: #0056b3;
+    text-align: center;
+    box-shadow: 0 11px 20px rgba(0, 0, 0, 0.6)
+}
+.flex3 h3::before{
+        content: "";
+        display: block;
+        width: 24%;
+        height: 2px;
+        background: #0056b3; 
+        position: relative;
+    } 
+    .flex2 h3::before{
+        content: "";
+        display: block;
+        width: 24%;
+        height: 2px;
+        background: #0056b3; 
+        position: relative;
+        padding: auto;
+    } 
+     #call {
+        width: 100%;
+        background-color: #0056b3;
+        height: 290px;
+        background-image:linear-gradient(hwb(216 23% 11% / 0.411), rgb(57, 75, 236)),
+        url(./MedStar\ Hospital\ Images/info-bg.jpg)
+        ;
+   
+     }
+     #call .content2{
+        max-width: 480px;
+        text-align: center;
+        margin: auto;
+        margin-top: 50px;
+        padding-top: 30px;
+     }
+ .but1{
+    margin-right: 20px;
+ }
+ .but1 , .but2{
+  height: 34px;
+  font-size: 18px;
+  border-radius: 5px;
+  border: none;
+  border: 1px solid white;
+  color: rgb(250, 245, 245);
+  background-color: #1e68b8;
+  transition: 0.3s;
+
+ }
+ .but1:hover{
+    background-color: white;
+    color: #0056b3;
+ }
+ .but2:hover{
+    background-color: white;
+    color: #0056b3;
+
+ }
+ .elements{
+    margin: auto;
+    max-width: 1200px;
+    margin-left: 90px;
+    position: relative;
+    margin-top: 80px;
+ }
+
+ .first-row ,.second-row{
+    display: flex;
+    margin-bottom: 50px;
+ }
+ .elements i{
+    position: absolute;
+    color: #0056b3;
+    margin-right: 60px;
+    margin-top: 22px;
+    margin-left: -40px;
+    font-size: 22px;
+ }
+
+
+
+ .boxs{
+    margin-top: 200px;
+    gap: 90px;
+    display: flex;
+    max-width: 1300px;
+    justify-content: center;
+ }
+ 
+  .second-box ,.first-box ,.third-box{
+    background-color: #e8f2fc;
+    width: 300px;
+    height: 400px;
+    text-align: center;
+    padding-top: 20px;
+    border-radius: 10px;
+  } 
+  .second-box a button,.first-box a button,.third-box a button{
+    width: 200px;
+    border: none;
+    outline: none;
+    background-color: #0056b3;
+    color: white;
+    height: 33px;
+    border-radius: 6px;
+    margin-top: 10px; 
+    font-size: 18px;
+    transition: 0.3s;
+}
+    .second-box a button:hover,.first-box a button:hover,.third-box a button:hover{
+
+       background-color:#474444; 
+
+    }
+
+
+  .fa-circle-xmark {
+    color: #474444; 
+}
+.fa-circle-check {
+    color: #3700ff; 
+}
+
+.fa-scissors ,
+.fa-tooth ,
+.fa-heart-pulse{
+
+    color: rgb(0, 47, 255);
+    font-size: 40px;
+}
+.boxs p span{
+    color: #0056b3;
+    font-size: 34px;
+    font-weight: 600;
+}
+
+.boxs h3{
+    font-size: 25px;
+}
+
+.boxs ul li{
+    display: flex;
+    gap: 45px;
+}
+
+#brand .row{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 90px;
+    margin-top: 100px;
+    background-image:linear-gradient(hwb(216 23% 11% / 0.411), rgb(57, 75, 236)),
+    url(./MedStar\ Hospital\ Images/info-bg.jpg)
+    ;
+    flex-wrap: wrap;
+    height: 240px;
+}
+#brand .row img{
+    width: 150px;
+    height: 150px;
+}
+#brand .row :nth-child(3){
+    width: 110px;
+    height: 110px;
+    padding-top: 20px;
+}
+#brand .row :nth-child(4){
+    width: 110px;
+    height: 110px;
+    padding-top: 20px;
+
+}
+   #Doctors  {
+    max-width: 1200px;
+    text-align: center;
+    margin-top: 120px;
+}
+
+ .tittlle h2{
+
+    font-size: 40px;
+}
+ .tittlle p{
+
+    max-width: 70%;
+    text-align: center;
+    margin-left: 170px;
+}
+.photos{
+    display: flex;
+    gap: 40px;
+    margin: 40px;
+}
+.photos img{
+    width: 380px;
+    height: 400px;
+
+}
+.photos .img1 , .photos .img2 ,.photos .img3{
+    background-color:white;
+    width: 400px;
+    height: 570px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5); 
+    border-radius: 12px;
+
+}
+.photos p{
+    color: #0056b3;
+    font-size: 18px;
+    font-weight: bold;
+}
+.photos button{
+    font-weight: bold;
+    width: 110px;
+    height: 28px;
+    border-radius: 30px;
+    background-color: #0056b3;
+    color: white;
+    border: none;
+    outline: none;
+}
+.photos button:hover{
+    background-color: #2c2d3f;
+
+}
+#Blogs{
+
+    max-width: 1200px;
+    text-align: center;
+    margin-top: 120px;
+
+}
+
+.imgs .img1 , .imgs .img2 ,.imgs .img3{
+    background-color:white;
+    width: 360px;
+    height: 570px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5); 
+    border-radius: 12px;
+
+}
+
+.imgs img{
+    width: 360px;
+    height: 300px;
+
+}
+.imgs{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    text-align: center;
+    margin-left: 100px;
+
+}
+.imgs input{
+    background-color: #0056b3;
+    border: none;
+    outline: none;
+    border-radius: 6px;
+    width: 110px;
+    height: 25px;
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 16px;
+    color: white;
+}
+
+
+.tittlle h2 , .tittlle img{
+
+margin-left: 300px;
+}
+.tittlle img{
+    margin-left: 600px;
+
+}
+.tittlle h2{
+    text-align: center;
+    margin-left: 70px;
+}
+#Contact{
+margin-top: 120px;
+padding: 6px 0;
+background-color:rgba(180, 178, 178, 0.089);
+}
+
+#Contact .contentt{
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    gap: 300px;
+}
+.form-control{
+    display: grid;
+    grid-template-columns:repeat(2,1fr) ;
+    gap: 20px;
+    margin-bottom: 20px;
+    width: 100%;
+} 
+
+.form-control input,
+.form-control textarea,
+.form-control select
+{
+padding:  10px ;
+
+}
+.form-control textarea{
+    width: 100%;
+}
+#Contact img{
+    max-width: 100%;
+}
+#Contact button{
+    background-color: #0056b3;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    width: 190px;
+    height: 33px;
+    margin-top: 20px;
+    font-size: 15px;
+    color: white;
+    margin-left: 20px;
+    transition: 0.2s;
+}
+#Contact button:hover{
+
+    background-color: rgb(50, 48, 48);
+
+}
+
+
+#footer{
+    margin-top: 100px;
+}
+#footer .partt1{
+    display: flex;
+    justify-content: center;
+}
+#footer form{
+    display: flex;
+    gap: 35px;
+    height: 28px;
+    margin-top: 30px;
+    /* margin: auto; */
+}
+ .partt1{
+    background-color: rgba(132, 162, 253, 0.199);
+    height: 190px;
+}
+.partt1 h2{
+    font-weight: 900;
+
+}
+
+.partt1 form input{
+    outline: none;
+    border: none;
+    width: 300px;
+    border-radius: 5px;
+    height: 35px;
+}
+.partt1 form button{
+
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    background-color: #0056b3;
+    color: #e8f2fc;
+    font-weight: bold;
+}
+.partt1 form button:hover{
+    background-color: #47ca4e;
+
+}
+.partt2{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    padding: 60px;
+    background-color: #0056b3;
+    color: white;
+}
+
+.about-us .iconss{
+    display: flex;
+    gap: 10px;
+}
+.about-us .iconss i {
+    background-color: #007bff;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    text-align: center;
+    color: white;
+    font-size: 24px;
+    transition: 0.3s;
+}
+.about-us .iconss i:hover {
+background-color: #e8f2fc;
+color: #0056b3;
+}
+
+
+.last-footer{
+    background-color: #3c5a7f;
+    display: flex;
+    justify-content: center;
+    color: #fff;
+
+}
+.partt2 h2 {
+    position: relative; 
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+
+.partt2 h2::after {
+    content: "";
+    display: block; 
+    width: 20%;
+    height: 2px; 
+    background-color: #f7f7fa;
+    position: absolute; 
+    left: 0;
+    bottom: 0; 
+}
+.Newsletter input{
+    border: none;
+    outline: none;
+}
+.Newsletter button{
+margin-left: 0px;
+}
+
+
+
+
+
+   
+  
+
+
+ 
+
+
+
+
+
+
+
+
